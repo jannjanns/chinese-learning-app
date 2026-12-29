@@ -1,0 +1,18 @@
+{
+  "name": "ก้าวแรกจีน · 小步中文",
+  "short_name": "ก้าวแรกจีน",
+  "description": "แอปเรียนภาษาจีนตั้งแต่เริ่มต้น พินอิน 4 เสียง คำศัพท์ HSK 1 แฟลชการ์ด ฝึกคัดลำดับขีด บทสนทนา และแบบทดสอบ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#C83E37",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
