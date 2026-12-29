@@ -1,4 +1,4 @@
-const CACHE_NAME = 'xiaobu-chinese-v6';
+const CACHE_NAME = 'xiaobu-chinese-v7';
 const CORE_ASSETS = [
   './',
   './index.html',
